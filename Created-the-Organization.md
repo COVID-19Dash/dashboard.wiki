@@ -1,0 +1,1 @@
+Today our **first step** was to create the organization and invite each other to upload and edit data.
