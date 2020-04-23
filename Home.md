@@ -1,1 +1,1 @@
-Welcome to the dashboard wiki!
+Page is visible at https://covid-19dash.github.io/dashboard/
