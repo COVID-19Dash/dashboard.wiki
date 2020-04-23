@@ -1,4 +1,4 @@
-#Issue "Create Navigation Bar for 3-Page Website" was completed
+# Issue "Create Navigation Bar for 3-Page Website" was completed
 
 Alexander Chow has resolved this issue, creating the top navigation for the 3-page website. 
 
