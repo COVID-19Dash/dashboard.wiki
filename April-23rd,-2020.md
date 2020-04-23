@@ -6,3 +6,7 @@ Edwin Kim has modified the original design to be of a more fitting colour scheme
 
 # Changes to colour of "Recovered" Bubbles
 Edwin Kim has changed the colour of the bubbles for the number of recovered patients to be green, a much more fitting colour than red, the previous colour.
+
+# Issue "Add Total Cases of COVID-19 to index.html" was Completed
+
+Edwin Kim has resolved this issue, adding bubbles for total cases to the leaflet map. 2 new files were added to the repository: convert_confirmed.py and leaflet2.txt
