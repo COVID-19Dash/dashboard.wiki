@@ -9,8 +9,8 @@ Edwin Kim has changed the colour of the bubbles for the number of recovered pati
 
 # Issue "Add Total Cases of COVID-19 to index.html" Completed
 
-Edwin Kim has resolved this issue, adding bubbles for total cases to the leaflet map. 2 new files were added to the repository: convert_confirmed.py and leaf2.txt
+Edwin Kim has resolved this issue, adding bubbles for total cases to the leaflet map. The colours of these bubbles are red. 2 new files were added to the repository: convert_confirmed.py and leaf2.txt
 
 # Issue "Add Total Deaths of COVID-19 to index.html" Completed
 
-Edwin Kim has resolved this issue, adding bubbles for total deaths to the leaflet map in index.html. 2 new files were added to the repository: convert_deaths.py and leaf3.txt
+Edwin Kim has resolved this issue, adding bubbles for total deaths to the leaflet map in index.html. The colours of these bubbles are a dark grey. 2 new files were added to the repository: convert_deaths.py and leaf3.txt
