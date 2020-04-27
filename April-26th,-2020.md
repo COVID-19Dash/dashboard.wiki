@@ -6,3 +6,6 @@ Edwin Kim has changed the font for the top navigation bar from Times New Roman t
 
 # Issue "Link Pages to Stylesheet" Completed
 Edwin Kim has resolved this issue, linking index.html to a stylesheet called dashboardstyles.css (added to GitHub). When the other pages are created, they will also be linked to this file. This saves space on each html file and also ensures that all 3 pages have **common design elements**, a necessity for proper websites.
+
+# Issue "Create Pages for "Map Information" and "About" Page" Completed
+Edwin Kim has resolved this issue, creating two new files in the GitHub repository (about.html and mapinfo.html). These files are all accessible from the top navigation bar. Edwin Kim has also linked the new pages to the stylesheet dashboardstyles.css.
