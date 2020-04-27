@@ -1,0 +1,2 @@
+# Renaming of .txt files
+Edwin Kim has renamed the leaf.txt files to be leaf(confirmed).txt, leaf(deaths).txt, and leaf(recovered).txt from leaf, leaf2, and leaf3. This is to make it easier to identify the files.
