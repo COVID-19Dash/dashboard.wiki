@@ -4,6 +4,8 @@ Alexander Chow has resolved this issue, creating the top navigation for the 3-pa
 
 Edwin Kim has modified the original design to be of a more fitting colour scheme.
 
+The issue was created on April 17th, 2020.
+
 # Changes to Colour of "Recovered" Bubbles
 Edwin Kim has changed the colour of the bubbles for the number of recovered patients to be green, a much more fitting colour than red, the previous colour. The modification was made to index.html.
 
@@ -11,6 +13,10 @@ Edwin Kim has changed the colour of the bubbles for the number of recovered pati
 
 Edwin Kim has resolved this issue, adding bubbles for total cases to the leaflet map. The colours of these bubbles are red. 2 new files were added to the repository: convert_confirmed.py and leaf2.txt
 
+The issue was created on April 17th, 2020.
+
 # Issue "Add Total Deaths of COVID-19 to index.html" Completed
 
 Edwin Kim has resolved this issue, adding bubbles for total deaths to the leaflet map in index.html. The colours of these bubbles are a dark grey. 2 new files were added to the repository: convert_deaths.py and leaf3.txt
+
+The issue was created on April 17th, 2020.
