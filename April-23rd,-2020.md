@@ -7,6 +7,7 @@ Edwin Kim has modified the original design to be of a more fitting colour scheme
 The issue was created on April 21st, 2020.
 
 # Changes to Colour of "Recovered" Bubbles
+
 Edwin Kim has changed the colour of the bubbles for the number of recovered patients to be green, a much more fitting colour than red, the previous colour. The modification was made to index.html.
 
 # Issue "Add Total Cases of COVID-19 to index.html" Completed
@@ -20,3 +21,7 @@ The issue was created on April 17th, 2020.
 Edwin Kim has resolved this issue, adding bubbles for total deaths to the leaflet map in index.html. The colours of these bubbles are a dark grey. 2 new files were added to the repository: convert_deaths.py and leaf3.txt
 
 The issue was created on April 17th, 2020.
+
+# Issue "Create Pages for "Map Information" and "About" Page" Opened
+
+The purpose of this issue is to create the other 2 pages of the website and link them together using the top navigation. This would finish up everything we need to do for site navigation (at the moment, at least). Top navigation is one of the most standard and effective ways to navigate between subpages in websites.
