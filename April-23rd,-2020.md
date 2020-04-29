@@ -25,3 +25,7 @@ The issue was created on April 17th, 2020.
 # Issue "Create Pages for "Map Information" and "About" Page" Opened
 
 The purpose of this issue is to create the other 2 pages of the website and link them together using the top navigation. This would finish up everything we need to do for site navigation (at the moment, at least). Top navigation is one of the most standard and effective ways to navigate between subpages in websites.
+
+# Issue "Create a Way to Toggle On/Off Bubbles" Opened
+
+This issue was created because we need to create a way to get the total cases, recoveries, and deaths markers to toggle on/off. Without it, the map is cluttered and is hard to navigate for the user. Additionally, it would be useful to the user if they could see the map **only** with recoveries/deaths/cases.
