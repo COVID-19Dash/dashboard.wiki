@@ -9,6 +9,9 @@ Process:
 5. Open terminal and run each python file to get the .txt files
 6. Copy + paste these new bubbles into index.html
 
+# Issue "Adjust Size of Bubbles" Opened
+This issue was created because the size of the bubbles need to be adjusted. Some of the bubbles for the total cases are way too large for anyone to interpret, making them useless. As such, the size of certain types of bubbles will need to be adjusted so that people can fully see and understand the interactive map.
+
 # Issue "Adjust Size of Bubbles" Completed
 Edwin Kim has resolved this issue (where the bubbles were far too large for anyone to use the map), reducing the size of each type of bubble by a certain amount. As such, edits were made to the python files convert_confirmed.py, convert_deaths.py, and convert_recover.py, as well as index.html (for the new bubbles). Furthermore, leaf.txt, leaf2.txt, and leaf3.txt was also updated. The next step is to create a way to "isolate" these bubbles (see just one type). Alexander Chow has been assigned that issue. 
 
