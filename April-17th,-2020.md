@@ -1,1 +1,2 @@
 # First Issues Created
+2 new issues were created: "Add Total Cases of COVID-19 to index.html" and "Add Total Deaths of COVID-19 to index.html". The explanation is that we wanted to add both the total cases and total deaths of COVID-19 to appear on the main page, along with the total recovered, which is already there (from the COVID-19 exemplar). This would complete the main page with all the circles we need to put in.
