@@ -9,5 +9,4 @@ Process:
 5. Make them equall space,d and side-by-side on the left side of the screen
 6. Assign the 3 positions. to the 3 squares and labels
 
-]
 ![Screen Shot 2020-05-01 at 8 48 44 PM](https://user-images.githubusercontent.com/55103098/80851039-2b687f00-8bed-11ea-842e-d3b1279929a3.png)
