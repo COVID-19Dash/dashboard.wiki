@@ -6,6 +6,8 @@ Edwin Kim has modified the original design to be of a more fitting colour scheme
 
 The issue was created on April 21st, 2020.
 
+![Screen Shot 2020-05-01 at 8 41 01 PM](https://user-images.githubusercontent.com/55103098/80850835-1808e400-8bec-11ea-9051-bd5b82c87ccd.png)
+
 # Changes to Colour of "Recovered" Bubbles
 
 Edwin Kim has changed the colour of the bubbles for the number of recovered patients to be green, a much more fitting colour than red, the previous colour. The modification was made to index.html.
