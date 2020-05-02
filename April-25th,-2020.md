@@ -19,3 +19,8 @@ Process:
 1. Edit each convert python program to multiply the value of the radius of the bubble by a different amount (e.g. confirmedradius = int(confirmed) * 3 while recoverradius = int(recovered) * 10
 2. Run all the programs in terminal to get the new circles
 3. Copy + paste these new bubbles into index.html
+
+# Screenshot
+This screenshot showcases all the work that has been completed today.
+
+![Screen Shot 2020-05-01 at 8 42 57 PM](https://user-images.githubusercontent.com/55103098/80850887-661de780-8bec-11ea-9c91-7583fb37ecc2.png)
