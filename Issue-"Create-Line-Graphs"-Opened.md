@@ -1,1 +1,0 @@
-We need to finish mapinfo.html by creating line graphs that visualize the rise in recoveries, deaths, and confirmed cases in Canada/Ontario over time. This will help the user understand the growth of COVID-19 in Canada/Ontario.
